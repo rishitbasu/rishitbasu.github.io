@@ -42,9 +42,9 @@
     svg.classList.add("cog-svg");
 
     svg.innerHTML = `
-      <path d="${path}" fill="#050505" stroke="#ff6b00" stroke-width="2.6" />
-      <circle cx="50" cy="50" r="24" fill="none" stroke="#ff6b00" stroke-width="2" />
-      <circle cx="50" cy="50" r="9" fill="#050505" stroke="#ff6b00" stroke-width="2.4" />
+      <path d="${path}" fill="#050505" stroke="var(--orange)" stroke-width="2.6" />
+      <circle cx="50" cy="50" r="24" fill="none" stroke="var(--orange)" stroke-width="2" />
+      <circle cx="50" cy="50" r="9" fill="#050505" stroke="var(--orange)" stroke-width="2.4" />
     `;
     return svg;
   }
