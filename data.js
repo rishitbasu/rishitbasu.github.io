@@ -5,110 +5,89 @@ const SITE_DATA = {
   },
 
   about: {
-    heading: "Personal Dossier // About Me",
+    heading: "About Me",
     paragraphs: [
-      "[PLACEHOLDER BIO PARAGRAPH 1] Replace this with your introduction—who you are, your journey as an MBBS student, and what drives your curiosity at the intersection of medicine and engineering.",
-      "[PLACEHOLDER BIO PARAGRAPH 2] Describe your hands-on approach to building software, medical study tools, or health-tech prototypes alongside your clinical and anatomical studies.",
-      "[PLACEHOLDER BIO PARAGRAPH 3] Mention your current areas of focus—such as gross anatomy, Python, algorithms, competitive programming, or upcoming hackathons and academic debates.",
-      "[PLACEHOLDER BIO PARAGRAPH 4] Add a closing note about what visitors can explore in the Education, Certificates, and Projects chambers—and how they can reach you via the brass console buttons below."
-    ],
-    highlights: [
-      { label: "FIELD", value: "[Placeholder: Medicine / MBBS]" },
-      { label: "CRAFT", value: "[Placeholder: Web Dev & Health-Tech]" },
-      { label: "CURRENTLY", value: "[Placeholder: Building Study Tools & Learning DSA]" }
+      "[Placeholder bio paragraph 1 — introduce yourself, your MBBS studies, and what you enjoy building.]",
+      "[Placeholder bio paragraph 2 — share your focus areas, coding projects, or interests outside lectures.]",
+      "[Placeholder bio paragraph 3 — add a closing note or what you are currently working on.]"
     ]
   },
 
   education: {
-    heading: "Academic Ledger // Education",
+    heading: "Education",
     entries: [
       {
-        period: "[YYYY – PRESENT]",
-        title: "[Placeholder: Bachelor of Medicine, Bachelor of Surgery (MBBS)]",
-        institution: "[Placeholder: Medical College Name, City]",
-        description: "[Placeholder: Add key coursework, first-year anatomy seminars, clinical rotations, or academic societies here.]"
+        period: "[YYYY – Present]",
+        title: "[Bachelor of Medicine, Bachelor of Surgery (MBBS)]",
+        institution: "[Medical College Name]",
+        description: "[Placeholder description — coursework, academic focus, or societies.]"
       },
       {
         period: "[YYYY – YYYY]",
-        title: "[Placeholder: Higher Secondary Education (Class XII)]",
-        institution: "[Placeholder: School Name, Board]",
-        description: "[Placeholder: Add stream details, notable exam scores, or science/olympiad achievements here.]"
+        title: "[Higher Secondary (Class XII)]",
+        institution: "[School Name]",
+        description: "[Placeholder description — stream and notable highlights.]"
       },
       {
         period: "[YYYY – YYYY]",
-        title: "[Placeholder: Secondary Education (Class X)]",
-        institution: "[Placeholder: School Name, Board]",
-        description: "[Placeholder: Add foundational academic milestones or extracurricular roles here.]"
+        title: "[Secondary (Class X)]",
+        institution: "[School Name]",
+        description: "[Placeholder description — foundational milestones.]"
       }
     ]
   },
 
   certificates: {
-    heading: "Sealed Credentials // Certificates",
+    heading: "Certificates",
     entries: [
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Certificate Title #1]",
-        issuer: "[Placeholder: Issuing Organization / Hackathon]",
-        description: "[Placeholder: Brief note on what this credential recognizes.]",
-        image: "" // Optional: add "assets/cert-1.jpg" when ready
+        date: "[Month YYYY]",
+        title: "[Certificate Title 1]",
+        issuer: "[Issuing Organization]",
+        image: "" // e.g. "assets/certificate-1.jpg"
       },
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Certificate Title #2]",
-        issuer: "[Placeholder: Issuing Organization / Course Platform]",
-        description: "[Placeholder: Brief note on skills or competition milestone.]",
-        image: "" // Optional: add "assets/cert-2.jpg"
-      },
-      {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Certificate Title #3]",
-        issuer: "[Placeholder: Issuing Institution]",
-        description: "[Placeholder: Brief note on seminar, debate, or technical certification.]",
+        date: "[Month YYYY]",
+        title: "[Certificate Title 2]",
+        issuer: "[Issuing Organization]",
         image: ""
       },
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Certificate Title #4]",
-        issuer: "[Placeholder: Issuing Institution]",
-        description: "[Placeholder: Extra placeholder entry to test scroll-driven gear rotation.]",
+        date: "[Month YYYY]",
+        title: "[Certificate Title 3]",
+        issuer: "[Issuing Organization]",
+        image: ""
+      },
+      {
+        date: "[Month YYYY]",
+        title: "[Certificate Title 4]",
+        issuer: "[Issuing Organization]",
         image: ""
       }
     ]
   },
 
   projects: {
-    heading: "Workshop Schematics // Projects",
+    heading: "Projects",
     entries: [
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Project Alpha]",
-        description: "[Placeholder: Describe the problem solved, architecture, and impact of your first featured project.]",
-        tags: ["HTML/CSS", "JavaScript", "Health-Tech"],
+        date: "[Month YYYY]",
+        title: "[Project Name 1]",
+        description: "[Placeholder description — what it does and how it was built.]",
         liveUrl: "#",
         repoUrl: "#"
       },
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Project Beta]",
-        description: "[Placeholder: Describe your custom study tool, parser, or web app here.]",
-        tags: ["PWA", "API", "Database"],
+        date: "[Month YYYY]",
+        title: "[Project Name 2]",
+        description: "[Placeholder description — what it does and how it was built.]",
         liveUrl: "#",
         repoUrl: "#"
       },
       {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Project Gamma]",
-        description: "[Placeholder: Describe another coding experiment, Python utility, or hackathon build.]",
-        tags: ["Python", "Algorithms", "Automation"],
-        liveUrl: "#",
-        repoUrl: "#"
-      },
-      {
-        date: "[MONTH YYYY]",
-        title: "[Placeholder: Project Delta]",
-        description: "[Placeholder: Add additional projects here—simply copy and paste this block to grow your archive.]",
-        tags: ["Web", "Prototype"],
+        date: "[Month YYYY]",
+        title: "[Project Name 3]",
+        description: "[Placeholder description — what it does and how it was built.]",
         liveUrl: "#",
         repoUrl: "#"
       }
@@ -116,35 +95,10 @@ const SITE_DATA = {
   },
 
   socials: [
-    {
-      id: "email",
-      label: "E-mail",
-      tooltip: "Press to send an E-mail",
-      url: "mailto:placeholder@example.com"
-    },
-    {
-      id: "github",
-      label: "GitHub",
-      tooltip: "Press to open GitHub profile",
-      url: "https://github.com/yourusername"
-    },
-    {
-      id: "twitter",
-      label: "Twitter",
-      tooltip: "Press to open Twitter / X profile",
-      url: "https://x.com/yourusername"
-    },
-    {
-      id: "instagram",
-      label: "Instagram",
-      tooltip: "Press to open Instagram profile",
-      url: "https://instagram.com/yourusername"
-    },
-    {
-      id: "linkedin",
-      label: "LinkedIn",
-      tooltip: "Press to open LinkedIn profile",
-      url: "https://linkedin.com/in/yourusername"
-    }
+    { id: "email", label: "E-mail", url: "mailto:placeholder@example.com" },
+    { id: "github", label: "GitHub", url: "https://github.com/yourusername" },
+    { id: "twitter", label: "Twitter", url: "https://x.com/yourusername" },
+    { id: "instagram", label: "Instagram", url: "https://instagram.com/yourusername" },
+    { id: "linkedin", label: "LinkedIn", url: "https://linkedin.com/in/yourusername" }
   ]
 };
