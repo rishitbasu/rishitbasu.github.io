@@ -7,9 +7,9 @@ const SITE_DATA = {
   about: {
     heading: "About Me",
     paragraphs: [
-      "[Placeholder bio paragraph 1 — introduce yourself, your MBBS studies, and what you enjoy building.]",
-      "[Placeholder bio paragraph 2 — share your focus areas, coding projects, or interests outside lectures.]",
-      "[Placeholder bio paragraph 3 — add a closing note or what you are currently working on.]"
+      "[Placeholder]",
+      "[Placeholder]",
+      "[Placeholder]"
     ]
   },
 
@@ -18,21 +18,21 @@ const SITE_DATA = {
     entries: [
       {
         period: "[YYYY – Present]",
-        title: "[Bachelor of Medicine, Bachelor of Surgery (MBBS)]",
-        institution: "[Medical College Name]",
-        description: "[Placeholder description — coursework, academic focus, or societies.]"
+        title: "[mbbs]",
+        institution: "[ltmmc]",
+        description: "[Placeholder]"
       },
       {
         period: "[YYYY – YYYY]",
         title: "[Higher Secondary (Class XII)]",
         institution: "[School Name]",
-        description: "[Placeholder description — stream and notable highlights.]"
+        description: "[Placeholder]"
       },
       {
         period: "[YYYY – YYYY]",
         title: "[Secondary (Class X)]",
         institution: "[School Name]",
-        description: "[Placeholder description — foundational milestones.]"
+        description: "[Placeholder]"
       }
     ]
   },
@@ -95,7 +95,7 @@ const SITE_DATA = {
   },
 
   socials: [
-    { id: "email", label: "E-mail", url: "mailto:placeholder@example.com" },
+    { id: "email", label: "E-mail", url: "mailto:rishitbasu8@gmail.com" },
     { id: "github", label: "GitHub", url: "https://github.com/yourusername" },
     { id: "twitter", label: "Twitter", url: "https://x.com/yourusername" },
     { id: "instagram", label: "Instagram", url: "https://instagram.com/yourusername" },
